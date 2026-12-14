@@ -1,0 +1,239 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos:                  */
+/*  Correo electrónico (uniovi):         */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+
+/*Especificidad: 011*/
+section:has(picture) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/*Especificidad: 012*/
+section:has(picture) > h3 {
+  flex-basis: 100%;
+  order: 1;
+}
+
+/*Especificidad: 012*/
+section:has(picture) > picture {
+  order: 2;
+}
+
+/*Especificidad: 012*/
+section:has(picture) > ul {
+  order: 3;
+  list-style: none; 
+}
+
+/*Especificidad: 011*/
+section:has(video) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+/*Especificidad: 011*/
+section:has(article + article) {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+  align-items: center;
+  gap: 1em;
+}
+
+/*Especificidad: 012*/
+section:has(article + article) > h3 {
+  grid-column: 1 / -1;
+}
+
+/*Especificidad: 001*/
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "cabecera  cabecera"
+    "migas     herramientas"
+    "principal principal"
+    "pie       pie";
+  grid-template-rows: auto auto 1fr auto;
+  margin: 0;
+}
+
+/*Especificidad: 001*/
+header {
+  grid-area: cabecera;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Botón del menú oculto en escritorio */
+/*Especificidad: 002*/
+header > button {
+  display: none;
+}
+
+div:has(search){
+  grid-area: herramientas;
+  padding: 0.25em 0.5em;
+  margin: 0.5em 1em 0.5em 0;
+  display: flex;
+  flex-direction: row;
+  justify-self: end;
+}
+
+/*Especificidad: 001*/
+search {
+  border: 2px solid var(--color-principal);
+}
+
+/*Especificidad: 011*/
+nav[aria-label="migas"] {
+  grid-area: migas;
+  align-self: center;
+}
+
+/*Especificidad: 001*/
+main {
+  grid-area: principal;
+}
+
+/* Mapa dinámico (Leaflet) */
+/*Especificidad: 003*/
+main > section > div {
+  width: 100%;
+  height: 30em;
+}
+
+/*Especificidad: 001*/
+footer {
+  grid-area: pie;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+}
+
+/*Especificidad: 001*/
+table {
+  border-collapse: collapse; 
+  width: 100%;
+  max-width: 30em;
+  margin: 1em 0;
+}
+
+/*Especificidad: 002*/
+th, td {
+  padding: 0.5em 0.75em;
+}
+
+@media screen and (max-width: 1024px) {
+
+  /*Especificidad: 011*/
+  section:has(article + article) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /*Especificidad: 001*/
+  header {
+    flex-direction: column;
+  }
+
+  /*Especificidad: 002*/
+  header > nav {
+    width: 100%;
+  }
+
+  /*Especificidad: 003*/
+  header > nav > ul {
+    display: flex;
+    justify-content: space-around;
+    padding-left: 0;
+  }
+
+  /*Especificidad: 011*/
+  nav[aria-label="migas"] {
+    display: none;
+  }
+
+  /*Especificidad: 001*/
+  video,
+  audio {
+    max-width: 100%;
+  }
+  header,
+  div:has(search) {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  /* Cuadrícula de corredores: pasa a 1 sola columna */
+  /*Especificidad: 011*/
+  section:has(article + article) {
+    grid-template-columns: 1fr;
+  }
+
+  /*Especificidad: 002*/
+  main img,
+  main video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Menú cerrado por defecto */
+  /*Especificidad: 002*/
+  header > nav {
+    /*ADVERTENCIA: redefinición de la propiedad display (menú cerrado por defecto) */
+    display: none;
+  }
+
+  /* Menú en estado abierto */
+  /*Especificidad: 012*/
+  header > nav.abierto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  /* Opciones del menú de navegación colocadas en columna */
+  /*Especificidad: 003*/
+  header > nav > ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Botón del menú visible en móvil */
+  /*Especificidad: 002*/
+  header > button {
+    /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  article h2 + img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+  /* Mapa dinámico: ocupa todo el ancho del dispositivo móvil */
+  /*Especificidad: 003*/
+  main > section > div {
+    width: 100%;
+    /*ADVERTENCIA: redefinición de la propiedad height (30em en escritorio) */
+    height: 22em;
+  }
+}

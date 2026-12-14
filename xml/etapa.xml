@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Gruissan-Aude a Font Romeu</nombre>
+    <número>3</número>
+    <longitud unidades="km">174</longitud>
+    <fecha>24/08/2026</fecha>
+    <tiempo_ganador></tiempo_ganador>
+    <velocidad_media_ganador unidades=""></velocidad_media_ganador>
+    <desnivel unidades="metros">2676</desnivel>
+    <lugar_inicio>Gruissan-Aude</lugar_inicio>
+    <lugar_llegada>Font Romeu</lugar_llegada>
+    <tipo_etapa categoria="media_motaña" />
+    <referencias>
+        <referencia>https://www.gruissan-mediterranee.com/es/descubrir/lugares-imprescindibles-en-gruissan/el-pueblo-de-gruissan/</referencia>
+        <referencia>https://www.audetourisme.com/es/el-aude-en-breve/corbieres-minervois-narbonnaise/gruissan/</referencia>
+        <referencia>https://www.visit-occitanie.com/es/rail-tour/gares-etapes/font-romeu/</referencia>
+    </referencias>
+    <fotografías>
+        <fotografía>fontromeu.jpg</fotografía>
+        <fotografía>gruissan.jpg</fotografía>
+    </fotografías>  
+    <vídeos>
+        <vídeo>LaVuelta.mp4</vídeo>
+    </vídeos>
+    <podcasts>
+        <podcast>LaVuelta.mp3</podcast>
+    </podcasts>
+    <lugar_salida_coordenadas>
+        <latitud_coord unidades="grados">43.1110</latitud_coord>
+        <longitud_coord unidades="grados">3.1018”</longitud_coord>
+        <altitud_coord unidades="metros">3.43</altitud_coord>
+    </lugar_salida_coordenadas>
+    <lugar_llegada_coordenadas>
+        <latitud_coord unidades="grados">42.5213</latitud_coord>
+        <longitud_coord unidades="grados">2.0371</longitud_coord>
+        <altitud_coord unidades="metros">1938</altitud_coord>
+    </lugar_llegada_coordenadas>
+    <hitos>
+        <hito>
+            <puerto categoría="primera" bonificado="si">
+                <coord_hito>
+                    <latitud_coord unidades="grados">42.5085</latitud_coord>
+                    <longitud_coord unidades="grados">2.1251</longitud_coord>
+                    <altitud_coord unidades="metros">1572</altitud_coord>
+                </coord_hito>
+                <distancia_salida unidades="km">157.8</distancia_salida>
+            </puerto>
+        </hito>
+        <hito>
+            <puerto categoría="segunda">
+                <coord_hito>
+                    <latitud_coord unidades="grados">42.5213</latitud_coord>
+                    <longitud_coord unidades="grados">2.0371</longitud_coord>
+                    <altitud_coord unidades="metros">1935</altitud_coord>
+                </coord_hito>
+                <distancia_salida unidades="km">174</distancia_salida>
+            </puerto>
+        </hito>
+        <hito>
+            <sprint_intermedio>
+                <coord_hito>
+                    <latitud_coord unidades="grados">42.5860</latitud_coord>
+                    <longitud_coord unidades="grados">2.3645</longitud_coord>
+                    <altitud_coord unidades="metros">450</altitud_coord>
+                </coord_hito>
+                <distancia_salida unidades="km">129</distancia_salida>
+            </sprint_intermedio>
+        </hito>
+    </hitos>
+    <puntos_anónimos>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">43.1183</latitud_coord>
+            <longitud_coord unidades="grados">3.0859</longitud_coord>
+            <altitud_coord unidades="metros">2.88</altitud_coord>
+            <distancia_salida unidades="km">1.5</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">43.1460</latitud_coord>
+            <longitud_coord unidades="grados">3.0514</longitud_coord>
+            <altitud_coord unidades="metros">7.38</altitud_coord>
+            <distancia_salida unidades="km">5.72</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">43.1540</latitud_coord>
+            <longitud_coord unidades="grados">2.9850</longitud_coord>
+            <altitud_coord unidades="metros">4.58</altitud_coord>
+            <distancia_salida unidades="km">11.2</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">43.0884</latitud_coord>
+            <longitud_coord unidades="grados">2.9383</longitud_coord>
+            <altitud_coord unidades="metros">19.38</altitud_coord>
+            <distancia_salida unidades="km">19.4</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">43.0049</latitud_coord>
+            <longitud_coord unidades="grados">2.9582</longitud_coord>
+            <altitud_coord unidades="metros">43.79</altitud_coord>
+            <distancia_salida unidades="km">28.11</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.8771</latitud_coord>
+            <longitud_coord unidades="grados">2.9898</longitud_coord>
+            <altitud_coord unidades="metros">17.02</altitud_coord>
+            <distancia_salida unidades="km">43.24</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.7617</latitud_coord>
+            <longitud_coord unidades="grados">2.8862</longitud_coord>
+            <altitud_coord unidades="metros">17.22</altitud_coord>
+            <distancia_salida unidades="km">58.57</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6975</latitud_coord>
+            <longitud_coord unidades="grados">2.8634</longitud_coord>
+            <altitud_coord unidades="metros">36.48</altitud_coord>
+            <distancia_salida unidades="km">65.9</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6843</latitud_coord>
+            <longitud_coord unidades="grados">2.7692</longitud_coord>
+            <altitud_coord unidades="metros">62.5</altitud_coord>
+            <distancia_salida unidades="km">73.84</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6983</latitud_coord>
+            <longitud_coord unidades="grados">2.6842</longitud_coord>
+            <altitud_coord unidades="metros">99.51</altitud_coord>
+            <distancia_salida unidades="km">80.99</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6804</latitud_coord>
+            <longitud_coord unidades="grados">2.6245</longitud_coord>
+            <altitud_coord unidades="metros">131.24</altitud_coord>
+            <distancia_salida unidades="km">86.29</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6458</latitud_coord>
+            <longitud_coord unidades="grados">2.5653</longitud_coord>
+            <altitud_coord unidades="metros">230.3</altitud_coord>
+            <distancia_salida unidades="km">92.38</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6469</latitud_coord>
+            <longitud_coord unidades="grados">2.5157</longitud_coord>
+            <altitud_coord unidades="metros">261.67</altitud_coord>
+            <distancia_salida unidades="km">96.49</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.6229</latitud_coord>
+            <longitud_coord unidades="grados">2.4394</longitud_coord>
+            <altitud_coord unidades="metros">340.19</altitud_coord>
+            <distancia_salida unidades="km">103.32</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.5920</latitud_coord>
+            <longitud_coord unidades="grados">2.3721</longitud_coord>
+            <altitud_coord unidades="metros">447.72</altitud_coord>
+            <distancia_salida unidades="km">109.79</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.5554</latitud_coord>
+            <longitud_coord unidades="grados">2.2717</longitud_coord>
+            <altitud_coord unidades="metros">631.16</altitud_coord>
+            <distancia_salida unidades="km">119</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.5053</latitud_coord>
+            <longitud_coord unidades="grados">2.1565</longitud_coord>
+            <altitud_coord unidades="metros">1219.04</altitud_coord>
+            <distancia_salida unidades="km">129.95</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.5078</latitud_coord>
+            <longitud_coord unidades="grados">2.1153</longitud_coord>
+            <altitud_coord unidades="metros">1580.97</altitud_coord>
+            <distancia_salida unidades="km">133.27</distancia_salida>
+        </punto_anónimo>
+        <punto_anónimo>
+            <latitud_coord unidades="grados">42.5152</latitud_coord>
+            <longitud_coord unidades="grados">2.0540</longitud_coord>
+            <altitud_coord unidades="metros">1810.75</altitud_coord>
+            <distancia_salida unidades="km">138.42</distancia_salida>
+        </punto_anónimo>
+    </puntos_anónimos>
+    <tres_primeros_clasificados_etapa>
+        <primer_clasificado><nombre></nombre></primer_clasificado>
+        <segundo_clasificado><nombre></nombre><diferencia_tiempo></diferencia_tiempo></segundo_clasificado>
+        <tercero_clasificado><nombre></nombre><diferencia_tiempo></diferencia_tiempo></tercero_clasificado>
+    </tres_primeros_clasificados_etapa>
+
+    <tres_primeros_clasificados_general>
+        <primer_clasificado><nombre>Tadej Pogacar</nombre></primer_clasificado>
+        <segundo_clasificado><nombre>Wout Van aert</nombre><diferencia_tiempo>+00h00'09"</diferencia_tiempo></segundo_clasificado>
+        <tercero_clasificado><nombre>James Matthew Brennan</nombre><diferencia_tiempo>+00h00'10"</diferencia_tiempo></tercero_clasificado>
+    </tres_primeros_clasificados_general>
+
+    <tres_primeros_equipos>
+        <primer_clasificado><nombre>UAE TEAM EMIRATES XRG</nombre></primer_clasificado>
+        <segundo_clasificado><nombre>TEAM VISMA | LEASE A BIKE</nombre><diferencia_tiempo>+00h00'03"</diferencia_tiempo></segundo_clasificado>
+        <tercero_clasificado><nombre>NETCOMPANY INEOS CYCLING TEAM</nombre><diferencia_tiempo>+00h00'23"</diferencia_tiempo></tercero_clasificado>
+    </tres_primeros_equipos>
+</etapa>

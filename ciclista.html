@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Iván Herrero Sánchez"/>
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026"/>
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0"/>
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="icon" type="image/png" sizes="32x32" href="multimedia/favicon.png"/>
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css?v=5"/>
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css?v=5"/>
+    <script src="js/menu.js?v=2" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <header>
+    <h1><a href="index.html">LaVuelta2026</a></h1>
+    <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html" title="Inicio">Inicio</a>
+        <a href="ciclista.html" title="Información del ciclista" aria-current="page">Ciclista</a>
+        <a href="equipo.html" title="Información del equipo">Equipo</a>
+        <a href="etapa.html" title="Información de la etapa">Etapa</a>
+        <a href="meteorologia.html" title="Información sobre la meteorologia">Meteorología</a>
+        <a href="clasificaciones.php" title="Información sobre las clasificaciones">Clasificaciones</a>
+        <a href="juegos.html" title="Juego de preguntas">Juegos</a>
+        <a href="ayuda.html" title="Ayuda sobre la página">Ayuda</a>
+    </nav>
+   </header>
+   <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa"/>
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..."/>
+        </search>
+        <a href="php/admin.php" title="Zona de administración" aria-current="page">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16">
+            Admin
+        </a>
+    </div>
+<nav aria-label="migas">
+  <ol>
+    <li><a href="index.html">Inicio</a></li>
+    <li>|</li>
+    <li>Ciclista</li>
+  </ol>
+</nav>
+   <main>
+    <h2>Callum Scotson</h2>
+    <section>
+        <h3>Datos personales</h3>
+        <ul>
+            <li>Callum Scotson</li>
+            <li>10/08/1996</li>
+            <li>Australia</li>
+            <li>DECATHLON CMA CGM TEAM</li>
+            <li>48</li>
+        </ul>
+        <picture>
+            <source srcset="multimedia/callumscotson_phone.png" width="162" height="203" media="(max-width: 720px)">
+            <source srcset="multimedia/callumscotson_tablet.png" width="202" height="269" media="(max-width: 1280px)">
+            <img src="multimedia/callumscotson.png" width="300" height="455" alt="Imagen del ciclista Callum Scotson"/>
+        </picture>
+    </section>
+    
+    <section>
+        <h3>Datos equipos</h3>
+        <ol>
+            <li>Decathlon CMA CGM Team</li>
+            <li>Decathlon AG2R La Mondiale Team</li>
+            <li>Team Jayco AlUla</li>
+            <li>Team BikeExchange - Jayco</li>
+            <li>Team BikeExchange</li>
+            <li>Mitchelton-Scott</li>
+            <li>Mitchelton - BikeExchange</li>
+            <li>BMC Development Team</li>
+            <li>Team Illuminate</li>
+        </ol>
+    </section>
+    <section>
+        <h3>Temporada 2025</h3>
+        <table>
+            <caption>Mejores puestos y resultados en carreras</caption>
+            <thead>
+                <tr>
+                    <th scope="col" id="th-carrera">Carrera</th>
+                    <th scope="col" id="th-puesto">Mejor puesto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row" id="th-andalucia">Vuelta a Andalucía</th>
+                    <td headers="th-puesto th-andalucia">4º</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="th-francia">Tour de France</th>
+                    <td headers="th-puesto th-francia">19º</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="th-suiza">Tour de Suisse</th>
+                    <td headers="th-puesto th-suiza">22º</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="th-romandia">Tour de Romandie</th>
+                    <td headers="th-puesto th-romandia">23º</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section>
+        <h3>Multimedia</h3>
+        <p>
+            Equipo <a href="https://www.lavuelta.es/es/equipo/DCT/decathlon-cma-cgm-team">Decathlon CMA CGM TEAM</a> de la Vuelta Ciclista a España 2026
+        </p>
+        <video controls poster="multimedia/videoposter.png">
+            <source src="multimedia/2705.0-2774.0.mp4" type="video/mp4">
+            <source src="multimedia/2705.0-2774.0.webm" type="video/webm">
+        </video>
+        <audio controls>
+            
+        </audio>
+    </section>
+   </main>
+   <footer>
+    <p>Iván Herrero Sánchez</p>
+    <address>
+        <a href="mailto:UO297383@uniovi.es">UO297383@uniovi.es</a>
+    </address>
+   </footer>
+</body>
+</html>
